@@ -1,0 +1,49 @@
+{
+  "name": "siki-site-open2ch",
+  "version": "1.0.0",
+  "description": "Siki site plugin for おーぷん２ちゃんねる (open2ch.net)",
+  "private": true,
+  "main": "dist/index.js",
+  "license": "MIT",
+  "siki": {
+    "type": "site",
+    "id": "open2ch",
+    "apiVersion": 1,
+    "title": "おーぷん２ちゃんねる",
+    "description": "おーぷん２ちゃんねるの板とスレッドを閲覧し、レス・スレッドの作成（お絵描き）をする",
+    "domains": [
+      "open2ch.net"
+    ],
+    "thread": {
+      "markup": "discord"
+    },
+    "post": {
+      "reply": true,
+      "createThread": true,
+      "drawing": {
+        "width": 490,
+        "height": 200
+      }
+    },
+    "homepage": "https://open2ch.net/",
+    "repository": "https://github.com/romtenma/siki-site-open2ch"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=cjs --target=node20 --outfile=dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"test/**/*.test.ts\"",
+    "validate": "npm run build && siki-site validate",
+    "pack": "npm run build && siki-site pack"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "dom-serializer": "^3.2.0",
+    "domhandler": "^6.0.1",
+    "domutils": "^4.1.2",
+    "esbuild": "^0.28.2",
+    "htmlparser2": "^12.0.0",
+    "siki-site-plugin-sdk": "file:./tools/siki-site-plugin-sdk",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
