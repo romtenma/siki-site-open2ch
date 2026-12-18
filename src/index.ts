@@ -20,7 +20,7 @@ import type { AnyNode, Element } from 'domhandler'
 import type {
   BoardInfo, BoardRef, FetchResult, Post, PostContext, PostDraft, PostResult, SiteContext,
   SitePlugin, SiteRef, ThreadDraft, ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow,
-} from 'siki-site-plugin-sdk'
+} from '@romtenma/siki-site-plugin-sdk'
 
 export const DOMAIN = 'open2ch.net'
 const ENCODING = 'utf8'

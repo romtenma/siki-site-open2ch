@@ -64,7 +64,7 @@ Node.js 20 以降が必要です。
 
 HTML は以前の内蔵の対応と同じ `htmlparser2` で読み、本文は同じ規則で書き出します。そのため `dist/index.js` には `htmlparser2`、`domutils`、`dom-serializer` が入ります（約 170KB）。
 
-SDK（`siki-site-plugin-sdk`）は npm に公開されていないため、ビルド済みのものを `tools/siki-site-plugin-sdk/` に置いています。本文の装飾（`siki.thread.markup`）とレスのレベル（`Post.level`）を扱える版の SDK が要ります。
+SDK は npm の [`@romtenma/siki-site-plugin-sdk`](https://www.npmjs.com/package/@romtenma/siki-site-plugin-sdk) を使います。本文の装飾（`siki.thread.markup`）とレスのレベル（`Post.level`）を扱える版の SDK が要ります。
 
 ## ライセンス
 
