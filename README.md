@@ -60,7 +60,7 @@ Node.js 20 以降が必要です。
 | `npm run validate` | ビルドしたうえで、package.json と `dist/index.js` を Siki と同じ規則で検査します。 |
 | `npm run pack` | 配布用の `release/open2ch-<version>.siki-site.zip` を作り、SHA-256 を表示します。 |
 
-`v1.0.0` のようなタグを push すると、GitHub Actions（`release.yml`）が zip を作って Release に添付します。新しい版は、登録一覧（[romtenma/siki-site-plugins](https://github.com/romtenma/siki-site-plugins)）の `index.json` の `versions` に追加します。書き込みの宣言（`siki.post`）を変えたときは、登録一覧の `post` も合わせます。
+`v1.0.0` のようなタグを push すると、GitHub Actions（`release.yml`）が zip を作って Release に添付します。新しい版は、登録一覧（[sikiapp/siki-site-plugins](https://github.com/sikiapp/siki-site-plugins)）の `index.json` の `versions` に追加します。書き込みの宣言（`siki.post`）を変えたときは、登録一覧の `post` も合わせます。
 
 HTML は以前の内蔵の対応と同じ `htmlparser2` で読み、本文は同じ規則で書き出します。そのため `dist/index.js` には `htmlparser2`、`domutils`、`dom-serializer` が入ります（約 170KB）。
 
