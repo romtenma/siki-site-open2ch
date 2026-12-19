@@ -1,6 +1,6 @@
 {
   "name": "siki-site-open2ch",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Siki site plugin for おーぷん２ちゃんねる (open2ch.net)",
   "private": true,
   "main": "dist/index.js",
@@ -9,10 +9,14 @@
     "type": "site",
     "id": "open2ch",
     "apiVersion": 1,
+    "apiLevel": 2,
     "title": "おーぷん２ちゃんねる",
     "description": "おーぷん２ちゃんねるの板とスレッドを閲覧し、レス・スレッドの作成（お絵描き）をする",
     "domains": [
       "open2ch.net"
+    ],
+    "bbsmenu": [
+      "https://menu.open2ch.net/bbsmenu.html"
     ],
     "thread": {
       "markup": "discord"
@@ -36,7 +40,7 @@
     "pack": "npm run build && siki-site pack"
   },
   "devDependencies": {
-    "@romtenma/siki-site-plugin-sdk": "^1.1.0",
+    "@romtenma/siki-site-plugin-sdk": "^1.2.0",
     "@types/node": "^20.19.43",
     "dom-serializer": "^3.2.0",
     "domhandler": "^6.0.1",
